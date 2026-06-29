@@ -1,6 +1,6 @@
-# Sitio Web E-commerce Institucional
+# Sitio Web Institucional
 
-Sitio web institucional multi-página con funcionalidad e-commerce para presentación de productos, planes de membresía y captación de clientes. Desarrollado en HTML/CSS/JS puro: rápido, liviano y sin costos de suscripción.
+Sitio web institucional multi-página para presentación de productos, planes de membresía y captación de clientes. Desarrollado en HTML/CSS/JS puro: rápido, liviano y sin costos de suscripción.
 
 ## El problema
 
